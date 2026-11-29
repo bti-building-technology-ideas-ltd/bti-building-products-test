@@ -679,3 +679,29 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.65 var(--
 .gallery-card[data-gallery-index="4"] {
   border-radius: var(--gallery-corner) var(--gallery-curve) var(--gallery-round) var(--gallery-corner);
 }
+
+.products-nav {
+  display: flex;
+  align-items: center;
+}
+
+.products-menu-toggle.nav-link {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  min-height: 40px;
+  padding-inline: 5px;
+}
+
+@media (max-width: 760px) {
+  .products-menu-toggle.nav-link {
+    min-width: 44px;
+  }
+}
+
+#quote-form .form-status a {
+  display: inline-block;
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

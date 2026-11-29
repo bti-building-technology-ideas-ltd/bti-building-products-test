@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Browse photographs from the bti Building Products gallery.">
+    <title>Photo Gallery | bti Building Products</title>
+    <link rel="icon" type="image/png" href="./brand%20logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./assets/css/editorial.css">
+    <script defer src="./assets/vendor/gsap.min.js"></script>
+    <script defer src="./assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="./assets/vendor/lenis.min.js"></script>
+    <script defer src="./assets/js/data/products.js"></script>
+    <script defer src="./assets/js/components/site-chrome.js"></script>
+    <script defer src="./assets/js/core/scroll.js"></script>
+    <script defer src="./assets/js/components/navigation.js"></script>
+    <script defer src="./assets/js/components/contact.js"></script>
+    <script defer src="./assets/js/pages/editorial.js"></script>
+</head>
+<body class="editorial-page" data-page="photo-gallery" id="top">
+    <a class="skip" href="#page-content">Skip to content</a>
+    <div data-site-header></div>
+    <main id="page-content">
+      <section class="editorial-hero" data-nav-dark aria-labelledby="page-title">
+  <div class="editorial-hero-media"><img src="./photo-gallery-cover.webp" alt="" fetchpriority="high"></div>
+  <div class="editorial-hero-copy"><h1 id="page-title">Photo gallery.</h1><p>See bti masonry finishes, landscape uses and the team behind the materials.</p><a class="line-link" href="#photos">Explore photos <span aria-hidden="true">↓</span></a></div>
+</section>
+      <section id="photos" class="editorial-section" aria-labelledby="photos-title">
+        <div class="editorial-section-head"><h2 id="photos-title">Materials and projects</h2></div>
+        <div class="editorial-filters" aria-label="Filter photos">
+          <button type="button" data-photo-filter="all" aria-pressed="true">All photos</button>
+          <button type="button" data-photo-filter="masonry" aria-pressed="false">Masonry</button>
+          <button type="button" data-photo-filter="landscape" aria-pressed="false">Landscaping</button>
+          <button type="button" data-photo-filter="factory" aria-pressed="false">Factory</button>
+        </div>
+        <div class="editorial-grid">
+          <figure class="editorial-tile" data-photo-group="landscape" data-editorial-reveal>
+            <button class="editorial-tile-image" type="button" data-photo aria-label="Enlarge Landscape use"><img src="./assets/images/experience/landscaping.jpg" alt="Hollow concrete blocks used in landscaping." loading="lazy"><span aria-hidden="true">↗</span></button>
+            <figcaption class="editorial-tile-copy"><h3>Landscape use</h3><p>Hollow concrete blocks used in landscaping.</p></figcaption>
+          </figure>
+          <figure class="editorial-tile" data-photo-group="masonry" data-editorial-reveal>
+            <button class="editorial-tile-image" type="button" data-photo aria-label="Enlarge Exposed masonry finish"><img src="./assets/images/experience/exposed-finish.jpg" alt="Pointed hollow-block wall without plaster." loading="lazy"><span aria-hidden="true">↗</span></button>
+            <figcaption class="editorial-tile-copy"><h3>Exposed masonry finish</h3><p>Pointed hollow-block wall without plaster.</p></figcaption>
+          </figure>
+          <figure class="editorial-tile" data-photo-group="masonry" data-editorial-reveal>
+            <button class="editorial-tile-image" type="button" data-photo aria-label="Enlarge Colour and joint finish"><img src="./assets/images/experience/pointed-wall.jpg" alt="An unplastered coloured hollow-block wall." loading="lazy"><span aria-hidden="true">↗</span></button>
+            <figcaption class="editorial-tile-copy"><h3>Colour and joint finish</h3><p>An unplastered coloured hollow-block wall.</p></figcaption>
+          </figure>
+          <figure class="editorial-tile" data-photo-group="masonry" data-editorial-reveal>
+            <button class="editorial-tile-image" type="button" data-photo aria-label="Enlarge Hollow-block wall"><img src="./assets/images/experience/hollow-wall.jpg" alt="Concrete hollow blocks laid in a finished wall." loading="lazy"><span aria-hidden="true">↗</span></button>
+            <figcaption class="editorial-tile-copy"><h3>Hollow-block wall</h3><p>Concrete hollow blocks laid in a finished wall.</p></figcaption>
+          </figure>
+          <figure class="editorial-tile" data-photo-group="factory" data-editorial-reveal>
+            <button class="editorial-tile-image" type="button" data-photo aria-label="Enlarge Factory visit"><img src="./assets/images/experience/factory-visit.jpg" alt="Visitors with the bti team at the Building Products factory." loading="lazy"><span aria-hidden="true">↗</span></button>
+            <figcaption class="editorial-tile-copy"><h3>Factory visit</h3><p>Visitors with the bti team at the Building Products factory.</p></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="editorial-contact" aria-labelledby="enquiry-title" data-editorial-reveal>
+  <div><h2 id="enquiry-title">Discuss your project.</h2><p>Tell us the material, location and approximate quantity you need.</p></div>
+  <div class="editorial-actions"><button class="editorial-primary" type="button" data-quote data-interest="Product consultation">Prepare an enquiry <span aria-hidden="true">↗</span></button><a class="editorial-outline" href="tel:16604">Call 16604</a></div>
+</section>
+    </main>
+    <div data-site-footer></div>
+    <dialog class="dialog media-dialog editorial-media-dialog" id="photo-dialog" aria-labelledby="photo-caption">
+        <button class="dialog-close" type="button" data-close aria-label="Close photo">×</button>
+        <img alt=""><p id="photo-caption"></p>
+    </dialog>
+</body>
+</html>
