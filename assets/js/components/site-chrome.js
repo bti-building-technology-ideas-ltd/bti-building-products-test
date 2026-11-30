@@ -79,7 +79,7 @@
             </div>
         </div>
         <div class="footer-bottom"><span>© 2026 bti Building Products</span><a
-                href="https://btibuildingproducts.com/privacy-policy/">Privacy Policy</a><a class="footer-back"
+                href="./privacy-policy.html">Privacy Policy</a><a class="footer-back"
                 href="#top">Back to top <span>↑</span></a></div>
     </footer>
     <div class="floating-contact">
@@ -114,6 +114,7 @@
   const currentSelector = {
     home: '[data-home-link]',
     about: '[data-about-link]',
+    privacy: '.footer-bottom [href="./privacy-policy.html"]',
     products: '[data-products-link]',
     product: '[data-products-link]',
     blog: '[data-blog-link]',

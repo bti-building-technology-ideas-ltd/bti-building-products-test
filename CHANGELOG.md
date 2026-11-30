@@ -33,3 +33,9 @@
 - Checked shared navigation, responsive menu placement, Escape behavior, duplicate IDs, horizontal overflow, both enquiry forms, international phone format and normalization, and required fields.
 - Checked Manufacturing deep links, Blog pagination history, reduced motion, and About Us with GSAP, ScrollTrigger and Lenis unavailable.
 - Third-party network requests were blocked in the matrix to isolate local behavior. Local requests completed without missing assets, uncaught errors or console error calls. No Lighthouse score was measured.
+
+## Local Privacy Policy
+
+- Replaced the footer and newsletter Privacy Policy destinations with a local page.
+- Added a typographic hero, animated shield illustration, responsive table of contents, active section, and reading progress.
+- The original notice describes the static implementation. Review the text before public launch and whenever data flows change.
