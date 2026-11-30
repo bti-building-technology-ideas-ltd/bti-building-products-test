@@ -116,6 +116,16 @@
   window.BTI.scroll.lenis?.resize();
   if (!gsap || !ScrollTrigger) return;
   gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', context => {
+    const contactIntro = main.querySelector('.contact-intro');
+    if (contactIntro && !location.hash) {
+      const formPanel = contactIntro.querySelector('.contact-enquiry');
+      gsap.timeline({ defaults: { ease: 'power3.out', clearProps: 'transform,opacity' } })
+        .from(contactIntro.querySelectorAll('.contact-method'), { y: 16, opacity: .4, duration: .58, stagger: .075 }, .08)
+        .from(formPanel, { y: 24, opacity: .66, duration: .8 }, .02)
+        .from(formPanel.querySelectorAll('.contact-enquiry-form > label, .contact-submit'), {
+          y: 12, opacity: .44, duration: .52, stagger: .055
+        }, .23);
+    }
     const hero = main.querySelector('.editorial-hero');
     const image = hero?.querySelector('.editorial-hero-media img');
     if (hero && !location.hash) {
