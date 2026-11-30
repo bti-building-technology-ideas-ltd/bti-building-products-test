@@ -38,4 +38,4 @@
 
 - Replaced the footer and newsletter Privacy Policy destinations with a local page.
 - Added a typographic hero, animated shield illustration, responsive table of contents, active section, and reading progress.
-- The original notice describes the static implementation. Review the text before public launch and whenever data flows change.
+- The local page now uses the supplied policy wording. Its Home and Contact links stay on the local site.

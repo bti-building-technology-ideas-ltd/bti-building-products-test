@@ -13,7 +13,8 @@
 }
 .privacy-hero-copy { position: relative; z-index: 1; }
 .privacy-hero h1 { margin: 15px 0; font: 400 clamp(49px, 10vw, 146px)/.95 var(--display); letter-spacing: -.075em; }
-.privacy-hero-copy > p:not(.eyebrow) { color: #dfdfdf; max-width: 38ch; font-size: clamp(16px, 2vw, 22px); }
+.privacy-breadcrumb { display: flex; flex-wrap: wrap; gap: 6px 10px; color: #dfdfdf; }
+.privacy-breadcrumb a:hover, .privacy-article p a { text-decoration: underline; text-underline-offset: 3px; }
 .privacy-hero .line-link { margin-top: 25px; }
 .privacy-art { position: absolute; width: min(49%, 600px); right: var(--pad); bottom: 4%; color: #e5e5e5; }
 .privacy-art-grid { stroke: currentColor; opacity: .18; }
@@ -35,7 +36,9 @@
 .privacy-toc a:is(:hover,[aria-current]) { background: #eaeaea; border-left-color: #252525; }
 .privacy-article { width: min(100%, 72ch); }
 .privacy-article section { padding: 0 0 32px; margin: 0 0 32px; border-bottom: 1px solid #d2d2d2; }
-.privacy-article h2 { font-size: clamp(30px, 4vw, 55px); margin-bottom: 14px; }
+.privacy-article h2 { font-size: clamp(28px, 3.3vw, 48px); margin-bottom: 14px; }
+.privacy-article h3 { margin: 23px 0 8px; font-size: clamp(17px, 1.65vw, 24px); letter-spacing: -.025em; }
+.privacy-article ul { padding-inline-start: 24px; margin-block: 0 16px; color: #3d3d3d; }
 .privacy-article p { margin-bottom: 12px; color: #3d3d3d; }
 .privacy-article .line-link { margin-top: 8px; }
 .privacy-page .footer-bottom [aria-current=page] { text-decoration: underline; text-underline-offset: 4px; }

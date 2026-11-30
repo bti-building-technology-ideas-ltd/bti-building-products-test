@@ -14,7 +14,7 @@ Reuse the existing CSS tokens, Space Grotesk and Manrope typography, image crops
 
 Compare at 320, 375, 390, 768, 1024, 1440 and 1920 pixels. Verify hero and navigation states, gallery interactions, deep links, menu Escape, form validation and responsive crops alongside screenshot comparisons.
 
-The reference includes a local Privacy Policy describing the static site. Review its text against the actual WordPress data flows before launch. About copy is still draft, and the specifications link opens the online catalogue. The forms prepare email drafts. A WordPress submission pipeline requires a delivery destination and end-to-end verification.
+The reference includes a local Privacy Policy with the supplied wording. Review its text against the actual WordPress data flows before launch. About copy is still draft, and the specifications link opens the online catalogue. The forms prepare email drafts. A WordPress submission pipeline requires a delivery destination and end-to-end verification.
 
 References
 - [WordPress template hierarchy](https://developer.wordpress.org/themes/classic-themes/basics/template-hierarchy/)
