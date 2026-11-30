@@ -8,6 +8,7 @@
                     alt="bti Building Products"><span class="brand-fallback" hidden>bti Building Products</span></a>
             <nav class="nav" aria-label="Main navigation" id="nav">
                 <a class="nav-link" data-home-link href="./index.html">Home</a>
+                <a class="nav-link" data-about-link href="./about-us.html">About Us</a>
                 <div class="nav-item products-nav">
                     <a class="nav-link" data-products-link href="./products.html">Products</a>
                     <button class="nav-link menu-toggle products-menu-toggle" type="button" data-menu="products-menu" aria-label="Show product options" aria-expanded="false" aria-controls="products-menu"><span class="chev" aria-hidden="true"></span></button>
@@ -61,7 +62,7 @@
                     href="./product.html?product=flick">Flick (Switches &amp; Sockets)</a>
             </div>
             <div class="footer-column">
-                <h3>Explore</h3><a href="#">About Us</a><a
+                <h3>Explore</h3><a href="./about-us.html">About Us</a><a
                     href="./photo-gallery.html">Photo Gallery</a><a
                     href="./video-gallery.html">Video Gallery</a><a
                     href="./blog.html">Blog</a><a href="./index.html#complimentary">Complimentary
@@ -78,7 +79,7 @@
             </div>
         </div>
         <div class="footer-bottom"><span>© 2026 bti Building Products</span><a
-                href="#">Privacy Policy</a><a class="footer-back"
+                href="https://btibuildingproducts.com/privacy-policy/">Privacy Policy</a><a class="footer-back"
                 href="#top">Back to top <span>↑</span></a></div>
     </footer>
     <div class="floating-contact">
@@ -112,6 +113,7 @@
   const page = document.body.dataset.page;
   const currentSelector = {
     home: '[data-home-link]',
+    about: '[data-about-link]',
     products: '[data-products-link]',
     product: '[data-products-link]',
     blog: '[data-blog-link]',

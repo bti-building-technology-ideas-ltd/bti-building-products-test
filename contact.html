@@ -23,6 +23,8 @@
     <script defer src="./assets/js/components/site-chrome.js"></script>
     <script defer src="./assets/js/core/scroll.js"></script>
     <script defer src="./assets/js/components/navigation.js"></script>
+    <script defer src="./assets/vendor/libphonenumber-max.js"></script>
+    <script defer src="./assets/js/components/phone-validation.js"></script>
     <script defer src="./assets/js/components/contact.js"></script>
     <script defer src="./assets/js/pages/editorial.js"></script>
     <script defer src="./assets/vendor/leaflet.js"></script>
@@ -63,7 +65,7 @@
         <div class="contact-enquiry">
           <h2 id="contact-enquiry-title">Tell us about your project.</h2>
           <p>Share what you need and prepare an email for our team.</p>
-          <form class="contact-enquiry-form" data-enquiry-form aria-labelledby="contact-enquiry-title">
+          <form id="contact-enquiry-form" class="contact-enquiry-form" data-enquiry-form aria-labelledby="contact-enquiry-title">
             <label><span class="contact-field-label">Full name</span><input name="name" autocomplete="name" placeholder="Your name" required></label>
             <label><span class="contact-field-label">Email</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
             <label><span class="contact-field-label">Phone <span class="contact-optional">(optional)</span></span><input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></label>

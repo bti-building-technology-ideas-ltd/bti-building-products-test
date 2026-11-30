@@ -59,16 +59,14 @@
       if (dialog.id === 'film-dialog') document.querySelector('#film-frame').replaceChildren();
     });
   });
-  function prepareEnquiry(event) {
-    event.preventDefault();
-    const enquiryForm = event.currentTarget;
+  function prepareEnquiry(enquiryForm, phone) {
     const details = new FormData(enquiryForm);
     const interest = details.get('product');
     const lines = [
       'Interest: ' + interest,
       'Name: ' + details.get('name').trim(),
       'Email: ' + details.get('email').trim(),
-      'Phone: ' + details.get('phone').trim(),
+      'Phone: ' + phone,
       '',
       details.get('message').trim(),
       '',
@@ -83,7 +81,20 @@
 
   document.querySelectorAll('#quote-form, [data-enquiry-form]').forEach(enquiryForm => {
     const feedback = enquiryForm.querySelector('.form-status');
-    enquiryForm.addEventListener('input', () => feedback.replaceChildren());
-    enquiryForm.addEventListener('submit', prepareEnquiry);
+    const validatePhone = app.attachPhoneValidation(enquiryForm.elements.phone);
+    const requiredText = [...enquiryForm.querySelectorAll('input:not([type="tel"])[required], textarea[required]')];
+    function validateText(field) {
+      field.setCustomValidity(field.value.trim() ? '' : 'Enter ' + (field.name === 'name' ? 'your name.' : field.name === 'email' ? 'your email address.' : 'your project details.'));
+    }
+    enquiryForm.addEventListener('input', event => {
+      feedback.replaceChildren();
+      if (requiredText.includes(event.target)) validateText(event.target);
+    });
+    enquiryForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const phone = validatePhone(true);
+      requiredText.forEach(validateText);
+      if (enquiryForm.reportValidity()) prepareEnquiry(enquiryForm, phone);
+    });
   });
 })();

@@ -705,3 +705,24 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.65 var(--
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* Shared country and telephone fields */
+.phone-field { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: end; gap: 8px 12px; }
+.phone-field label { min-width: 0; }
+.phone-field input, .phone-field select { min-width: 0; }
+.phone-field .phone-error { grid-column: 1 / -1; margin: 0; color: #862d2d; font-size: 13px; }
+.phone-field .phone-error:empty { height: 0; margin-top: -8px; }
+.phone-field input[aria-invalid="true"] { border-color: #862d2d; }
+.contact-enquiry-form > .phone-field { grid-column: 1 / -1; }
+@media (min-width: 761px) and (max-width: 850px) {
+  .header .nav-shell { gap: 12px; }
+  .header .nav { gap: 14px; }
+}
+@media (max-width: 760px) {
+  .header .mega { top: calc(var(--nav) + 306px); max-height: calc(100dvh - var(--nav) - 306px); }
+  .header .nav-link.current { text-decoration: underline; text-underline-offset: 5px; }
+}
+@media (max-width: 760px) and (max-height: 520px) {
+  .header .nav { padding-block: 6px; }
+  .header .nav-link, .header .nav-item { height: 34px; }
+  .header .mega { top: calc(var(--nav) + 216px); max-height: calc(100dvh - var(--nav) - 216px); }
+}
