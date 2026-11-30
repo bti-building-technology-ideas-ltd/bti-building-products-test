@@ -32,35 +32,50 @@
     <a class="skip" href="#page-content">Skip to content</a>
     <div data-site-header></div>
     <main id="page-content">
-      <section class="editorial-hero contact-lead" data-nav-dark aria-labelledby="page-title">
-        <div class="editorial-hero-media"><img src="./assets/images/catalogue/showcase-flick-workspace.webp" alt="" fetchpriority="high"></div>
-        <div class="editorial-hero-copy">
+      <section class="contact-intro" data-nav-dark aria-labelledby="page-title">
+        <div class="contact-intro-details">
           <h1 id="page-title">Contact us.</h1>
-          <p>Talk with bti Building Products about material selection, specifications or supply.</p>
-          <div class="editorial-actions">
-            <button class="editorial-primary" type="button" data-quote>Prepare an enquiry <span aria-hidden="true">↗</span></button>
-            <a class="editorial-outline" href="#office-location">Find our office</a>
-          </div>
-        </div>
-      </section>
-      <section id="contact-options" class="editorial-section contact-section" aria-labelledby="contact-title">
-        <div class="editorial-section-head"><h2 id="contact-title">Choose how to reach us.</h2></div>
-        <div class="editorial-grid contact-grid">
-          <article class="editorial-tile contact-tile" data-editorial-reveal>
+          <p>Talk with our team about material selection, specifications or supply.</p>
+        <div class="contact-methods">
+          <article class="contact-method">
             <div class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3.5l-5-2-2 2a13 13 0 0 1-6-6l2-2z"/></svg></div>
-            <h3>Phone</h3><p>Call for availability, pricing and supply questions.</p>
-            <a class="contact-primary-link" href="tel:16604">16604 <span aria-hidden="true">↗</span></a><a class="contact-secondary-link" href="tel:+8809613191919">+880 9613-191919</a>
+            <h3>Phone</h3>
+            <div class="contact-method-links"><a class="contact-primary-link" href="tel:16604">16604 <span aria-hidden="true">↗</span></a><a class="contact-secondary-link" href="tel:+8809613191919">+880 9613-191919</a></div>
           </article>
-          <article class="editorial-tile contact-tile" data-editorial-reveal>
+          <article class="contact-method">
             <div class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-13.4 7.8L3 21l1.6-4.5A9 9 0 1 1 21 11.5Z"/><path d="M9 7h-.9c-.7 0-1.1.6-1.1 1.4 0 3.4 3.2 6.6 6.6 6.6.8 0 1.4-.4 1.4-1.1V13l-2.1-1-1 1a6 6 0 0 1-2.9-2.9l1-1z"/></svg></div>
-            <h3>WhatsApp</h3><p>Message us with the product, location and quantity you need.</p>
-            <a class="contact-primary-link" href="https://wa.me/8801313401405?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20bti%20Building%20Products.">Open WhatsApp <span aria-hidden="true">↗</span></a>
+            <h3>WhatsApp</h3>
+            <div class="contact-method-links"><a class="contact-primary-link" href="https://wa.me/8801313401405?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20bti%20Building%20Products.">Open WhatsApp <span aria-hidden="true">↗</span></a></div>
           </article>
-          <article class="editorial-tile contact-tile" data-editorial-reveal>
+          <article class="contact-method">
             <div class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
-            <h3>Email</h3><p>Send project requirements or attach a drawing using your email app.</p>
-            <a class="contact-primary-link contact-email" href="mailto:info@btibuildingproducts.com">info@btibuildingproducts.com <span aria-hidden="true">↗</span></a>
+            <h3>Email</h3>
+            <div class="contact-method-links"><a class="contact-primary-link contact-email" href="mailto:info@btibuildingproducts.com">info@btibuildingproducts.com <span aria-hidden="true">↗</span></a></div>
           </article>
+        </div>
+          <a class="contact-office-link" href="#office-location">Find our Gulshan office <span aria-hidden="true">&darr;</span></a>
+        </div>
+        <div class="contact-enquiry">
+          <h2 id="contact-enquiry-title">Tell us about your project.</h2>
+          <p>Share what you need and prepare an email for our team.</p>
+          <form class="contact-enquiry-form" data-enquiry-form aria-labelledby="contact-enquiry-title">
+            <label>Full name <input name="name" autocomplete="name" required></label>
+            <label>Email <input name="email" type="email" autocomplete="email" required></label>
+            <label>Phone <span class="contact-optional">(optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
+            <label>Interested in <select name="product">
+                    <option>General enquiry</option>
+                    <option>Concrete Hollow Block</option>
+                    <option>Concrete Solid Brick</option>
+                    <option>Unipavers</option>
+                    <option>Pavement Tiles</option>
+                    <option>Flick (Switches &amp; Sockets)</option>
+                    <option>Product consultation</option>
+                    <option>Quotation support</option>
+                </select></label>
+            <label class="contact-form-wide">Project details <textarea name="message" rows="4" placeholder="Tell us about the product, quantity or project location." required></textarea></label>
+            <button type="submit" class="contact-submit">Prepare email enquiry <span aria-hidden="true">&nearr;</span></button>
+            <p class="form-status contact-form-wide" role="status"></p>
+          </form>
         </div>
       </section>
       <section id="office-location" class="contact-location" aria-labelledby="office-title">

@@ -59,10 +59,10 @@
       if (dialog.id === 'film-dialog') document.querySelector('#film-frame').replaceChildren();
     });
   });
-  form.addEventListener('input', () => status.replaceChildren());
-  form.addEventListener('submit', event => {
+  function prepareEnquiry(event) {
     event.preventDefault();
-    const details = new FormData(form);
+    const enquiryForm = event.currentTarget;
+    const details = new FormData(enquiryForm);
     const interest = details.get('product');
     const lines = [
       'Interest: ' + interest,
@@ -78,6 +78,12 @@
     link.textContent = 'Open email draft';
     link.href = 'mailto:info@btibuildingproducts.com?subject=' + encodeURIComponent('bti enquiry: ' + interest) +
       '&body=' + encodeURIComponent(lines.join('\r\n'));
-    status.replaceChildren('Draft ready. Open your email app and send it there. ', link);
+    enquiryForm.querySelector('.form-status').replaceChildren('Draft ready. Open your email app and send it there. ', link);
+  }
+
+  document.querySelectorAll('#quote-form, [data-enquiry-form]').forEach(enquiryForm => {
+    const feedback = enquiryForm.querySelector('.form-status');
+    enquiryForm.addEventListener('input', () => feedback.replaceChildren());
+    enquiryForm.addEventListener('submit', prepareEnquiry);
   });
 })();

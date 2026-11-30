@@ -51,7 +51,7 @@
 
       const outgoing = cards.filter(card => !card.hidden);
       transition = gsap.to(outgoing, {
-        y: -14, opacity: 0, duration: .22, stagger: .035, ease: 'power2.in',
+        y: -14, opacity: 0, duration: .22, stagger: { amount: .18 }, ease: 'power2.in',
         onComplete: () => {
           gsap.set(outgoing, { clearProps: 'transform,opacity' });
           const shown = renderPage(page);
@@ -60,9 +60,9 @@
           const images = shown.map(card => card.querySelector('.editorial-tile-image'));
           const copy = shown.map(card => card.querySelector('.editorial-tile-copy'));
           transition = gsap.timeline()
-            .fromTo(images, { '--blog-wipe': '52%' }, { '--blog-wipe': '0%', stagger: .11, duration: .82, ease: 'power3.inOut' }, 0)
+            .fromTo(images, { '--blog-wipe': '52%' }, { '--blog-wipe': '0%', stagger: { amount: .38 }, duration: .82, ease: 'power3.inOut' }, 0)
             .fromTo(copy, { y: 18, opacity: .45 }, {
-              y: 0, opacity: 1, stagger: .11, duration: .58, ease: 'power3.out', clearProps: 'transform,opacity'
+              y: 0, opacity: 1, stagger: { amount: .38 }, duration: .58, ease: 'power3.out', clearProps: 'transform,opacity'
             }, .2);
         }
       });
